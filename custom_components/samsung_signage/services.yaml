@@ -1,0 +1,15 @@
+send_command:
+  target:
+    entity:
+      integration: samsung_signage
+      domain: media_player
+  fields:
+    command:
+      required: true
+      example: "12"
+      selector:
+        text:
+    data:
+      example: "1e"
+      selector:
+        text:

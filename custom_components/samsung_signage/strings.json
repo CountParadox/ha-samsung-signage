@@ -1,0 +1,150 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Samsung signage display",
+        "description": "Enter the display's IP address. The display must be switched on and connected to the network.",
+        "data": {
+          "host": "Host",
+          "port": "Port",
+          "display_id": "Display ID",
+          "name": "Name"
+        },
+        "data_description": {
+          "port": "Samsung displays use 1515.",
+          "display_id": "The device ID from the display's menu, normally 0 or 1.",
+          "name": "Leave empty to use the name set on the display."
+        }
+      },
+      "scan": {
+        "title": "Scan for inputs",
+        "description": "The display cannot list its inputs and picture modes, so they are found by trying each one. The display is muted and visibly switches around for up to a minute, then returns to its current input. You can also do this later with the scan button.",
+        "data": {
+          "scan_now": "Scan now"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "No answer. Check the address and the display ID, and that the display is switched on.",
+      "not_mdc": "The device did not answer like a Samsung signage display.",
+      "display_off": "The display is in standby. Switch it on and try again."
+    },
+    "abort": {
+      "already_configured": "This display is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Polling interval (seconds)",
+          "broadcast_address": "Wake-on-LAN broadcast address"
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "signal": {
+        "name": "Signal"
+      },
+      "fault": {
+        "name": "Fault"
+      }
+    },
+    "button": {
+      "scan": {
+        "name": "Scan inputs"
+      },
+      "restart": {
+        "name": "Restart"
+      }
+    },
+    "number": {
+      "backlight": {
+        "name": "Backlight"
+      },
+      "brightness": {
+        "name": "Brightness"
+      },
+      "contrast": {
+        "name": "Contrast"
+      },
+      "sharpness": {
+        "name": "Sharpness"
+      },
+      "color": {
+        "name": "Color"
+      },
+      "tint": {
+        "name": "Tint"
+      },
+      "color_temperature": {
+        "name": "Color temperature"
+      }
+    },
+    "remote": {
+      "remote": {
+        "name": "Remote"
+      }
+    },
+    "select": {
+      "picture_mode": {
+        "name": "Picture mode"
+      },
+      "energy_saving": {
+        "name": "Energy saving"
+      },
+      "aspect_ratio": {
+        "name": "Aspect ratio"
+      },
+      "color_tone": {
+        "name": "Color tone"
+      },
+      "sound_mode": {
+        "name": "Sound mode"
+      }
+    },
+    "sensor": {
+      "temperature": {
+        "name": "Temperature"
+      },
+      "panel_time": {
+        "name": "Panel on time"
+      }
+    },
+    "switch": {
+      "screen_off": {
+        "name": "Screen off"
+      },
+      "remote_lock": {
+        "name": "Remote and key lock"
+      },
+      "osd": {
+        "name": "On-screen display"
+      },
+      "auto_power": {
+        "name": "Automatic power on"
+      },
+      "network_standby": {
+        "name": "Network standby"
+      }
+    }
+  },
+  "services": {
+    "send_command": {
+      "name": "Send raw command",
+      "description": "Sends any command from Samsung's MDC protocol and returns the data of the reply.",
+      "fields": {
+        "command": {
+          "name": "Command",
+          "description": "The command as two hex digits, for example 12 for the volume."
+        },
+        "data": {
+          "name": "Data",
+          "description": "Hex bytes, for example 1e. Leave it out to read the current value."
+        }
+      }
+    }
+  }
+}

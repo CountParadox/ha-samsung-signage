@@ -1,0 +1,86 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "signal": {
+        "default": "mdi:video-input-hdmi"
+      }
+    },
+    "button": {
+      "scan": {
+        "default": "mdi:radar"
+      }
+    },
+    "number": {
+      "backlight": {
+        "default": "mdi:brightness-7"
+      },
+      "brightness": {
+        "default": "mdi:brightness-6"
+      },
+      "contrast": {
+        "default": "mdi:contrast-circle"
+      },
+      "sharpness": {
+        "default": "mdi:image-filter-center-focus"
+      },
+      "color": {
+        "default": "mdi:palette"
+      },
+      "tint": {
+        "default": "mdi:invert-colors"
+      },
+      "color_temperature": {
+        "default": "mdi:thermometer-lines"
+      }
+    },
+    "remote": {
+      "remote": {
+        "default": "mdi:remote"
+      }
+    },
+    "select": {
+      "picture_mode": {
+        "default": "mdi:image-multiple"
+      },
+      "energy_saving": {
+        "default": "mdi:leaf"
+      },
+      "aspect_ratio": {
+        "default": "mdi:aspect-ratio"
+      },
+      "color_tone": {
+        "default": "mdi:palette-swatch"
+      },
+      "sound_mode": {
+        "default": "mdi:equalizer"
+      }
+    },
+    "sensor": {
+      "panel_time": {
+        "default": "mdi:timer-outline"
+      }
+    },
+    "switch": {
+      "screen_off": {
+        "default": "mdi:monitor-off"
+      },
+      "remote_lock": {
+        "default": "mdi:lock"
+      },
+      "osd": {
+        "default": "mdi:message-text"
+      },
+      "auto_power": {
+        "default": "mdi:power-plug"
+      },
+      "network_standby": {
+        "default": "mdi:lan-connect"
+      }
+    }
+  },
+  "services": {
+    "send_command": {
+      "service": "mdi:console"
+    }
+  }
+}
